@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Guía de Spring Boot para el previo de microservicios y código completo del proyecto Biblioteca.">
+  <meta name="theme-color" content="#121c37">
+  <title>Microservicios · Guía del previo</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script defer src="contenido.js"></script>
+  <script defer src="sitio.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Ir al contenido</a>
+  <aside class="sidebar" aria-label="Navegación principal">
+    <a href="#inicio" class="brand">
+      <span class="brand-icon" aria-hidden="true">{ }</span>
+      <span><strong>Microservicios</strong><small>Spring Boot · Guía del previo</small></span>
+    </a>
+    <nav id="menu"></nav>
+    <button type="button" id="atajos" class="shortcut-help" aria-haspopup="dialog">
+      <span>Atajos del teclado</span><kbd>?</kbd>
+    </button>
+  </aside>
+
+  <main id="contenido-principal" tabindex="-1">
+    <div class="topbar">
+      <span id="ruta" aria-hidden="true"></span>
+      <button type="button" class="mobile-help" id="atajos-movil" aria-haspopup="dialog">Atajos <kbd>?</kbd></button>
+    </div>
+    <div id="vista"></div>
+  </main>
+
+  <dialog id="ayuda" aria-labelledby="titulo-ayuda">
+    <div class="dialog-heading">
+      <h2 id="titulo-ayuda">Atajos de teclado</h2>
+      <form method="dialog"><button class="subtle" type="submit" aria-label="Cerrar ayuda">Cerrar</button></form>
+    </div>
+    <p>Presiona una letra desde cualquier sección. Los atajos se pausan mientras escribes en un campo.</p>
+    <ul id="lista-atajos"></ul>
+    <label class="shortcut-toggle"><input type="checkbox" id="activar-atajos" checked> Activar atajos de una sola tecla</label>
+  </dialog>
+
+  <noscript><p class="noscript">Habilita JavaScript para navegar por la guía y el explorador de código.</p></noscript>
+</body>
+</html>
