@@ -2,6 +2,8 @@
 
 Material de estudio del simulacro Biblioteca UFPS. Incluye el flujo de una petición, anotaciones, validaciones, CRUD, códigos HTTP y Docker.
 
+**[Abrir la guía web en GitHub Pages](https://stevencardenas-dev.github.io/guia-microservicios-biblioteca/)**
+
 - [Guía de estudio](GUIA-DE-ESTUDIO.md)
 - [Código y arranque de Biblioteca](biblioteca/README.md)
 - [Archivos de la guía web](docs/)
